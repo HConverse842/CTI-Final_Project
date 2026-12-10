@@ -34,6 +34,9 @@ rate.
 
 The AI we used was to find research for how the different parts of the computer work and format it nicely. For the code itself, we did not use AI, rather watched tutorial videos on how to code the game.
 
+https://share.gemini.google/UzW9EQSqmdwA
+
+
 ## Research Document
 
 https://waketechedu-my.sharepoint.com/:x:/g/personal/ktekin_my_waketech_edu/IQDb8oVNYjkcTYIhmq7FrHPqAZabKdP5_i8tHseThtzHnck?e=9ij7b9
