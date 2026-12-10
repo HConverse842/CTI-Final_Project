@@ -32,7 +32,7 @@ rate.
 
 ## AI Usage Statement
 
-We did not use AI to create the game, rather watched tutorial videos on how to code the game.
+The AI we used was to find research for how the different parts of the computer work and format it nicely. For the code itself, we did not use AI, rather watched tutorial videos on how to code the game.
 
 ## Research Document
 
@@ -46,4 +46,8 @@ https://waketechedu-my.sharepoint.com/:p:/g/personal/hrconverse_my_waketech_edu/
 ## Trello Task Board
 
 https://trello.com/invite/b/6b16dc283fbd2c3efc43314d/ATTIf0cf72132771786b736fc4690a1e0997AF787D0D/cti-110final-project
+
+## Sources
+
+
 
