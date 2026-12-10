@@ -29,3 +29,8 @@ rate.
 
 This is the link to the presentation for this project  
 https://waketechedu-my.sharepoint.com/:p:/g/personal/hrconverse_my_waketech_edu/IQBNBnkFSt6_SLt4z9ND6jAQAQTeUvjm17nRu_bfCn7NyAo?e=EtcsuU
+
+## Trello Task Board
+
+https://trello.com/invite/b/6b16dc283fbd2c3efc43314d/ATTIf0cf72132771786b736fc4690a1e0997AF787D0D/cti-110final-project
+
