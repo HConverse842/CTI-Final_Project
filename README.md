@@ -30,10 +30,18 @@ Its very simple... just click! The bitcoin button will give you money the more t
 click it. Once you have gotten enough money, purchase the upgrades to gain money at a faster  
 rate.
 
+## AI Usage Statement
+
+We did not use AI to create the game, rather watched tutorial videos on how to code the game.
+
+## Research Document
+
+
+
 ## Presentation Link
 
 This is the link to the presentation for this project  
-https://waketechedu-my.sharepoint.com/:p:/g/personal/hrconverse_my_waketech_edu/IQBNBnkFSt6_SLt4z9ND6jAQAQTeUvjm17nRu_bfCn7NyAo?e=EtcsuU
+https://waketechedu-my.sharepoint.com/:p:/g/personal/hrconverse_my_waketech_edu/IQDmGIZt_3cJT77J_Y2Cn-QlAfUlNV7aicEhdwkSJBhF8GA?e=LBcYsp
 
 ## Trello Task Board
 
