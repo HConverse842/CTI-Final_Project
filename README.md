@@ -20,9 +20,7 @@ the upgrades you can make to your computer.
 ## How can I play the game?
 
 To play this game you will need to down an executable file (.exe) that contains it.  
-The file is given below if you wish to download and play.
-
--- insert game file --
+You can find the file within the GitHub repo  
 
 ## How to play
 
