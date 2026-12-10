@@ -52,5 +52,7 @@ https://trello.com/invite/b/6b16dc283fbd2c3efc43314d/ATTIf0cf72132771786b736fc46
 
 ## Sources
 
+https://www.youtube.com/watch?v=AE5d9mOEJ4Q
+
 
 
