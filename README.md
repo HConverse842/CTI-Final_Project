@@ -12,3 +12,20 @@ more quickly and see how big you can make the number go.
 2. The upgrade buttons -- adds a multiplier to the amount of money you get per click  
 3. Info button -- info button opens a popup that gives information about the parts of a computer  
 
+## How can I play the game?
+
+To play this game you will need to down an executable file (.exe) that contains it.  
+The file is given below if you wish to download and play.
+
+-- insert game file --
+
+## How to play
+
+Its very simple... just click! The bitcoin button will give you money the more times you  
+click it. Once you have gotten enough money, purchase the upgrades to gain money at a faster  
+rate.
+
+## Presentation Link
+
+This is the link to the presentation for this project  
+https://waketechedu-my.sharepoint.com/:p:/g/personal/hrconverse_my_waketech_edu/IQBNBnkFSt6_SLt4z9ND6jAQAQTeUvjm17nRu_bfCn7NyAo?e=EtcsuU
