@@ -2,9 +2,14 @@
 
 ## Game Description
 
-The goal of the game is to simply click the bitcoin button and generate money,  
-very similar to how the game Cookie Clicker works. Buy upgrades to generate money  
-more quickly and see how big you can make the number go.  
+The objective of the game is to make and collect as much money as possible by clicking  
+on the cookie. Each click on the cookie is money added to your balance.   
+Click more to earn more. The money you earn is used to upgrade your personal computer   
+that starts as a mediocre computer. Earn enough money to upgrade it to a more powerful   
+computer. You upgrade your computer's capability by buying computer parts and   
+installing them on your computer. Graphic cards, video cards, CPUs (Central   
+Processing Unit), memory card, RAM, PSU, motherboard and storage are among   
+the upgrades you can make to your computer.     
 
 ## Game Mechanics
 
